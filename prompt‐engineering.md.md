@@ -1,6 +1,6 @@
 # AI and Prompt Engineering
 
-Read the following pages from this [Prompt Engineering Guide](https://www.promptingguide.ai/){:target="_blank"}
+Read the following pages from this [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
 1. [Introduction](https://www.promptingguide.ai/introduction)
 1. [Basics of Prompting](https://www.promptingguide.ai/introduction/basics)
