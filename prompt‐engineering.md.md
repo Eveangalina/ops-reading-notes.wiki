@@ -2,26 +2,15 @@
 
 Read the following pages from this [Prompt Engineering Guide](https://www.promptingguide.ai/){:target="_blank"}
 
-1. [Introduction](https://www.promptingguide.ai/introduction){:target="_blank"}
-1. [Basics of Prompting](https://www.promptingguide.ai/introduction/basics){:target="_blank"}
-1. [Prompt Elements](https://www.promptingguide.ai/introduction/elements){:target="_blank"}
-1. [General Tips for Designing Prompts](https://www.promptingguide.ai/introduction/tips){:target="_blank"}
+1. [Introduction](https://www.promptingguide.ai/introduction)
+1. [Basics of Prompting](https://www.promptingguide.ai/introduction/basics)
+1. [Prompt Elements](https://www.promptingguide.ai/introduction/elements)
+1. [General Tips for Designing Prompts](https://www.promptingguide.ai/introduction/tips)
 
 ## Assignment
 
-1. Confirm you have an active chatbot account
-   - [OpenAI](https://chat.openai.com/){:target="_blank"}
-   - [Google Bard](https://bard.google.com){:target="_blank"}
-1. Ask your chatbot to explain a topic or something related to your previous work experience and see how accurate it is.
+   - [OpenAI] https://chat.openai.com/c/38c5e0aa-3932-44e8-9bea-df0563a3e115
+   - [Google Bard] https://bard.google.com/chat/b71a43259e2f9f42
 
-Examples could include:
-
-- How do you make a ragout sauce?
-- Teach me a new scale on the guitar.
-- Teach me how to change the oil in my car.
-
-You could also use [Awesome ChatGPT prompts](https://prompts.chat/){:target="_blank"} to help you have fun using chatbots!
-
-## Submission Instructions
-
-Create a markdown file titled `prompt-engineering.md` in your reading notes repo and share the output from your chatbot. Submit the link to this created file.
+Ive asked the Google Bard chat bot to answer two questions; 1. How do I update my training record's in the United States Marine Corps? 2. When checking in to a new duty station in the Marine Corps, which office do I go to first? 
+The answers that google's AI provided were as accurate as possible in terms of the names of general offices in which to look for and which source documentation and information to come prepared with. 
